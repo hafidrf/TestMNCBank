@@ -8,7 +8,7 @@ android {
     compileSdkVersion 29
     buildToolsVersion "29.0.3"
     defaultConfig {
-        applicationId "com.demo.toolstracking"
+        applicationId "com.hafidrf.dominictoretto"
         minSdkVersion 19
         targetSdkVersion 29
         versionCode 1
@@ -52,3 +52,7 @@ dependencies {
     //Lottie
     implementation "com.airbnb.android:lottie:3.6.1"
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
